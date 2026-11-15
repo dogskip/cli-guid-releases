@@ -1,15 +1,15 @@
 {
-  "version": "v1.7.0",
-  "notes": "학습 내용과 검색·이동 기능을 개선했습니다.",
-  "pub_date": "2026-11-15T05:33:12.029Z",
+  "version": "v1.7.1",
+  "notes": "저장 오류 안내와 재시도 버튼을 개선했습니다.",
+  "pub_date": "2026-11-15T06:37:31.614Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVE1aN3NGa0hVQjE2NG9ENFJ2bVVhdGhFeFN2K1c1c1pCK3ZMK2lLSE5qZHpNbEJuZlJ4TW5wRTFicEhWYjMyT08xTXhQVm1tY2x1Z3ZqREs3Y21wNndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzE5OTg0CWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjcuMApYUnRLV08wcVpxdWFNbnBFT3NPakxiR3YxanFQbkVxL0YzRzVnaEFabkpkU3l5dXJTUi9GWEFWR1dZY1Z5bTYvYnArdStUQk5DYmxQVVlIemphNWxEUT09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.7.0_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVEZmVmkvSmF6MmFZQ3doSi9tSTlBNzFJSjJLanN2WDdqbnZWQmgzQjdlSXpZY1ZDcEJ3SGNjUC9kc042UlppSFMvWE9sTHQrZEJXQUZBQ1RxSVJGTWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzI0MTAyCWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjcuMQo2dy9mK2dxeCthandCVzFOZGExTmJIRUI4bXI0ODZPV1VKUGhlK0cyNjhWdFJJQWVqN0xWbDhVSjJ3Wm9paXBRWmVyZlVxRkl2ZmxSY2FaWFNjRzFBdz09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.7.1_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVEM5NDhBTTNXOGtmVVRvUTdhVlFnYm8rU21iQlJzcFE1bTlia1hVaXhoZi9iejRQVmtycnR1VkhOdklJTEpmekJBUzJ6TnNjcXJPWlVkZjJaVWNvTndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzIwNjQzCWZpbGU6QUkgQ0xJIEd1aWRlXzEuNy4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjcuMAoyaHV6bnlvSVE2NENrVW1VWjlTZ2x3VWpKVDY2bTNITGREbGFRVXl3bWZnU3hFci9kOUNrUjBGbTd0anJ6MGpISDU2ejBRdFV3NHZOcFJRdkVaZUNBZz09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.7.0_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVE9zN3Ftc09GNEQxUnZPVDRqbjh1Sk5jVi9xVDFobkJaZkdrU0VUNTFTRUZMY3VlYWJCQkhNaEJ4OWRSU3JQRXkzNFgxak82K1RnMGhHU2lMWmpuT0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NzI0NTMzCWZpbGU6QUkgQ0xJIEd1aWRlXzEuNy4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjcuMQppSWREQnZHams1TjNqSTJrNGlnbU5CS0Vub2tmdW9XU3hWajY2ZjVNRjdKWWZ4MG1DY0JSVWdNbTFiU0JPUExVc1RrK3ZZM2lCOVhzUmV6czhDVkVEQT09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.7.1_x64_en-US.msi"
     }
   }
 }
