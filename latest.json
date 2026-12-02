@@ -1,15 +1,15 @@
 {
-  "version": "v1.8.1",
-  "notes": "31장 모두 계정 없이 예시 기록을 읽고 직접 판단한 뒤 해설을 확인할 수 있습니다.",
-  "pub_date": "2026-12-01T06:37:27.602Z",
+  "version": "v1.8.2",
+  "notes": "페이지 끝까지 스크롤하거나 하단 목차를 클릭할 때 현재 위치와 목차 활성 표시가 정확히 맞도록 수정했습니다.",
+  "pub_date": "2026-12-02T04:45:35.912Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVENDVWMvRnVqVmRkS0Q3M0xNWkFTWHRhb3VwbUlXTTBkQ05BKzJKSDFCRit5aGkrOGlES3lRUUNBV3B5Yzh6SVE0aGNVWGlJUS9weFRWdzI1ekovS3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA2MjgzCWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjguMQpZdGZ3VzRHdTk4Y2JMRUZjR25NTjRZMS9MWmdPYk1GNlNpMlAvQUFwNDNMUHVPeUFKTkREeUZlRkpOZy92S2JGTGM0ZHZ0TERBYTVNNXVGZjU1ZlREUT09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.1_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVEp5cWVLMFJGbncxTGUvQmJNTmJCOFhmdWhLeW9NMWJPTGlPK0lsVW1YeDE3SWRDR1BuVmQzM1hQeFNaOUlMaXRsc0x4TUt5TzY4SlIyeTcxL2FGQkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2Mjc4CWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjguMgpzQ0haeHpwYksyRGNFQkNVWm14eENaanVRQ2dKMDhVbTJMOFJjaUdpMmN2WkFYajFoYUhXeUVMUnlCZURGcEFlYWtzWk9heW9Cdk5qdVBLQ1haNm9EUT09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.2_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVElrNE83RFhnZ2F5R3d3ZFh1QTExZlRYTHNRMmR5RGsrUUphRmtURENNUUxHbitkVG41UStkcEdncFJ5RExLVy9BcTUzdDU3cDFua1RoWVhoUmtIZWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA2OTI5CWZpbGU6QUkgQ0xJIEd1aWRlXzEuOC4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjguMQpzSVY2TnhCVDdyL3Z5ZnBwK082ZE9rUG91Ti93RXV3TXVjbWU4c2tZUTV4dUNCTVJDWHcrd1Z4cFVhTC9tSlRMSzZXV1U2QTNQYUVGMmNJOEg0aWFCQT09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVERWZkNieUhMdlZhOUNhUzRrUyttZ0kyZkg1cGkwY2RaSkwyU3FGZ1pIWXFhd0VUVFhQL3BIb1N5MHBvcm1lbHJ5RlFLQ0RvK0VmUUIrd3pUMGRUbXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2NjIwCWZpbGU6QUkgQ0xJIEd1aWRlXzEuOC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjguMgpraytWMm9tV3pxeEc5dDYrdmdvOE5zSDRKS3NGWGxnZ2FKa05Wd2VNZ1E5bC83NktCV3JBa29TYlYva0Z1SERwelczeUlsS1RpRzNIdHBrK3BHK3lBZz09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.2_x64_en-US.msi"
     }
   }
 }
