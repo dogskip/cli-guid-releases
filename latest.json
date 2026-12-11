@@ -1,15 +1,15 @@
 {
-  "version": "v1.8.2",
-  "notes": "페이지 끝까지 스크롤하거나 하단 목차를 클릭할 때 현재 위치와 목차 활성 표시가 정확히 맞도록 수정했습니다.",
-  "pub_date": "2026-12-02T04:45:35.912Z",
+  "version": "v1.9.0",
+  "notes": "커리큘럼을 공통 기초 7장과 도구별 실전 5장(전체 22개 챕터)으로 압축·윤문하고, 구 챕터 주소와 저장 진도의 리다이렉트 호환을 추가했습니다.",
+  "pub_date": "2026-12-11T08:59:54.907Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVEp5cWVLMFJGbncxTGUvQmJNTmJCOFhmdWhLeW9NMWJPTGlPK0lsVW1YeDE3SWRDR1BuVmQzM1hQeFNaOUlMaXRsc0x4TUt5TzY4SlIyeTcxL2FGQkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2Mjc4CWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjguMgpzQ0haeHpwYksyRGNFQkNVWm14eENaanVRQ2dKMDhVbTJMOFJjaUdpMmN2WkFYajFoYUhXeUVMUnlCZURGcEFlYWtzWk9heW9Cdk5qdVBLQ1haNm9EUT09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.2_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVExBcGc1RDRYUGRvY1lVMm5tNk0rQUFxZi84eHVpWWRnSTRRL0g3bUJXandXMlR3ajZnM1FpdEFtaklreFhEV1lHaVE1Nm1hZVU3V2lzSk16K3g3UmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc4ODY2CWZpbGU6QUkgQ0xJIEd1aWRlLmFwcC50YXIuZ3oJdmVyc2lvbjoxLjkuMAo3N24veitmQmxVNjVmWDlKNGhQbkhMYlhOTDhnUmY1MlRoNktXMjY0OEdSeEswS0FDZ0pORExyT3FjZjB4S1ROeEdMLzFSRmpKOTJJeU1ZbUxxcllEdz09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.9.0_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVERWZkNieUhMdlZhOUNhUzRrUyttZ0kyZkg1cGkwY2RaSkwyU3FGZ1pIWXFhd0VUVFhQL3BIb1N5MHBvcm1lbHJ5RlFLQ0RvK0VmUUIrd3pUMGRUbXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg2NjIwCWZpbGU6QUkgQ0xJIEd1aWRlXzEuOC4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjguMgpraytWMm9tV3pxeEc5dDYrdmdvOE5zSDRKS3NGWGxnZ2FKa05Wd2VNZ1E5bC83NktCV3JBa29TYlYva0Z1SERwelczeUlsS1RpRzNIdHBrK3BHK3lBZz09Cg==",
-      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.8.2_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURE9qS1Fqb2dnVE5ZWHphOFIreVU3NkpJZTZQT1JGdFYvRFVoTU4zbCtsVUNxZUpzVk40clUydTJLUFQwdzd4cGNQb2RvcGZuK3BNNzJrbUVzSm9IVWIrMzkzd1BRbmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc5NDU0CWZpbGU6QUkgQ0xJIEd1aWRlXzEuOS4wX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjoxLjkuMAo1SWpqV2FZdkt2aWQwYlFlNnp1VUxubWhYZmJCOWQ4U2ZvV3ozUGkxZjg2bWJ6ZVNFZ0ZjY3JzcHVuRUlrSEsycWorVEZYdjlMTHBuVEo3Vlp5eURBdz09Cg==",
+      "url": "https://dogskip.github.io/cli-guid-releases/AI.CLI.Guide_1.9.0_x64_en-US.msi"
     }
   }
 }

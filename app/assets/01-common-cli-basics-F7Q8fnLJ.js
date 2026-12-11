@@ -1,0 +1,25 @@
+import{t as e}from"./vendor-react-DZhFMPlP.js";var t=e();function n(e){let n={a:`a`,code:`code`,h1:`h1`,h2:`h2`,li:`li`,ol:`ol`,p:`p`,pre:`pre`,table:`table`,tbody:`tbody`,td:`td`,th:`th`,thead:`thead`,tr:`tr`,ul:`ul`,...e.components},{LearningObjective:r,SummaryBox:a}=n;return r||i(`LearningObjective`,!0),a||i(`SummaryBox`,!0),(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(n.h1,{children:`CLI 공통 시작하기`}),`
+`,(0,t.jsx)(n.p,{children:`이제 공통 기초의 큰 그림은 거의 다 잡으셨습니다. 본격적으로 도구를 설치하기 전에 세 가지 AI CLI의 성격을 가볍게 비교해 보고, 어떤 도구를 고르든 첫 실행 전에 챙겨 두면 좋은 확인 순서를 정리해 둡니다.`}),`
+`,(0,t.jsx)(r,{items:[`Codex, Antigravity, Claude의 특징을 비교해 지금 연습할 도구 하나를 고른다`,`도구와 상관없이 실행 전에 챙겨야 할 네 가지 사전 확인 순서를 익힌다`]}),`
+`,(0,t.jsx)(n.h2,{id:`세-가지-ai-cli-무엇부터-써-볼까요`,"data-toc-id":`세-가지-ai-cli-무엇부터-써-볼까요`,"data-toc-slug":`세-가지-ai-cli-무엇부터-써-볼까요`,"data-toc-depth":`0`,children:`세 가지 AI CLI, 무엇부터 써 볼까요`}),`
+`,(0,t.jsx)(n.p,{children:`어느 도구를 먼저 익혀도 기본 원리는 거의 같습니다. 이미 구독 중인 계정이 있거나 팀에서 사용하는 도구가 있다면 그쪽부터 시작하시는 편이 가장 부담 없습니다. 상단 도구 선택기나 아래 표의 링크로 바로 이동할 수 있습니다.`}),`
+`,(0,t.jsxs)(n.table,{children:[(0,t.jsx)(n.thead,{children:(0,t.jsxs)(n.tr,{children:[(0,t.jsx)(n.th,{children:`도구`}),(0,t.jsx)(n.th,{children:`실행 명령`}),(0,t.jsx)(n.th,{children:`규칙 파일`}),(0,t.jsx)(n.th,{children:`특징 한눈에 보기`}),(0,t.jsx)(n.th,{children:`바로가기`})]})}),(0,t.jsxs)(n.tbody,{children:[(0,t.jsxs)(n.tr,{children:[(0,t.jsx)(n.td,{children:`Codex`}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.code,{children:`codex`})}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.code,{children:`AGENTS.md`})}),(0,t.jsxs)(n.td,{children:[`OpenAI 제공, `,(0,t.jsx)(n.code,{children:`config.toml`}),` 설정, `,(0,t.jsx)(n.code,{children:`codex exec`}),` 자동화`]}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.a,{href:`?guide=codex&chapter=codex-quick-start`,children:`Codex 실습`})})]}),(0,t.jsxs)(n.tr,{children:[(0,t.jsx)(n.td,{children:`Antigravity`}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.code,{children:`agy`})}),(0,t.jsx)(n.td,{children:`워크스페이스 규칙`}),(0,t.jsxs)(n.td,{children:[`Google 제공, `,(0,t.jsx)(n.code,{children:`plan`}),`·`,(0,t.jsx)(n.code,{children:`auto`}),` 실행 모드, Plugin과 산출물 검토`]}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.a,{href:`?guide=antigravity&chapter=antigravity-quick-start`,children:`Antigravity 실습`})})]}),(0,t.jsxs)(n.tr,{children:[(0,t.jsx)(n.td,{children:`Claude`}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.code,{children:`claude`})}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.code,{children:`CLAUDE.md`})}),(0,t.jsxs)(n.td,{children:[`Anthropic 제공, `,(0,t.jsx)(n.code,{children:`.claude/rules/`}),` 규칙 분리, Auto memory와 `,(0,t.jsx)(n.code,{children:`-p`}),` 자동화`]}),(0,t.jsx)(n.td,{children:(0,t.jsx)(n.a,{href:`?guide=claude&chapter=claude-quick-start`,children:`Claude 실습`})})]})]})]}),`
+`,(0,t.jsx)(n.h2,{id:`어떤-도구든-켜기-전에-챙길-네-가지`,"data-toc-id":`어떤-도구든-켜기-전에-챙길-네-가지`,"data-toc-slug":`어떤-도구든-켜기-전에-챙길-네-가지`,"data-toc-depth":`0`,children:`어떤 도구든 켜기 전에 챙길 네 가지`}),`
+`,(0,t.jsxs)(n.ol,{children:[`
+`,(0,t.jsxs)(n.li,{children:[`터미널에서 `,(0,t.jsx)(n.code,{children:`pwd`}),`와 `,(0,t.jsx)(n.code,{children:`git rev-parse --show-toplevel`}),`이 같은 프로젝트 루트인지 먼저 맞춥니다.`]}),`
+`,(0,t.jsxs)(n.li,{children:[(0,t.jsx)(n.code,{children:`git status --short`}),`로 이전 작업 흔적이 남아 있는지 확인해 둡니다. 모르는 변경이 있다면 먼저 정리하는 편이 안전합니다.`]}),`
+`,(0,t.jsxs)(n.li,{children:[(0,t.jsx)(n.code,{children:`<도구> --version`}),`과 `,(0,t.jsx)(n.code,{children:`<도구> --help`}),`로 지금 내 컴퓨터에 깔린 버전과 실제 옵션을 확인합니다.`]}),`
+`,(0,t.jsx)(n.li,{children:`첫 대화는 파일 수정 금지 조건을 붙여 README나 폴더 구조를 요약해 달라고 부탁하며 가볍게 시작합니다.`}),`
+`]}),`
+`,(0,t.jsx)(n.h2,{id:`실습`,"data-toc-id":`실습`,"data-toc-slug":`실습`,"data-toc-depth":`0`,children:`실습`}),`
+`,(0,t.jsx)(n.p,{children:`도구별 트랙으로 넘어가기 전에 터미널에서 아래 세 줄을 쳐 보며 몸풀기를 해 보세요. 아직 아무 도구도 설치하지 않으셨다면 세 번째 줄은 건너뛰고 바로 원하는 도구의 설치 장으로 이동하셔도 됩니다.`}),`
+`,(0,t.jsx)(n.pre,{children:(0,t.jsx)(n.code,{className:`language-bash`,children:`pwd
+git status --short
+codex --version   # 또는 agy --version, claude --version
+`})}),`
+`,(0,t.jsxs)(n.p,{children:[`프로젝트 루트 주소와 깨끗한 작업 트리, 그리고 `,(0,t.jsx)(n.code,{children:`codex-cli 0.x.y`}),` 같은 버전 문자열이 보이면 바로 다음 단계로 가실 준비가 끝난 것입니다. 혹시 `,(0,t.jsx)(n.code,{children:`command not found`}),`가 뜬다면 아직 설치 전이거나 터미널을 새로 열어야 하는 상태이니, 각 도구의 첫 장에서 차근차근 해결해 보겠습니다.`]}),`
+`,(0,t.jsx)(a,{title:`핵심 요약`,children:(0,t.jsxs)(n.ul,{children:[`
+`,(0,t.jsxs)(n.li,{children:[`Codex(`,(0,t.jsx)(n.code,{children:`codex`}),`), Antigravity(`,(0,t.jsx)(n.code,{children:`agy`}),`), Claude(`,(0,t.jsx)(n.code,{children:`claude`}),`) 가운데 이미 계정이 있거나 친숙한 도구 하나부터 시작하세요`]}),`
+`,(0,t.jsx)(n.li,{children:`어떤 CLI를 열든 위치 확인, Git 상태 확인, 버전 확인, 읽기 전용 첫 요청 순서를 지키면 안전합니다`}),`
+`,(0,t.jsxs)(n.li,{children:[`세부 옵션은 버전마다 조금씩 바뀌므로 `,(0,t.jsx)(n.code,{children:`<도구> --help`}),`로 내 컴퓨터의 실제 안내를 확인하는 습관이 좋습니다`]}),`
+`]})})]})}function r(e={}){let{wrapper:r}=e.components||{};return r?(0,t.jsx)(r,{...e,children:(0,t.jsx)(n,{...e})}):n(e)}function i(e,t){throw Error(`Expected `+(t?`component`:`object`)+" `"+e+"` to be defined: you likely forgot to import, pass, or provide it.")}export{r as default};
